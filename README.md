@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.png" alt="Caietul scoutului" width="380"></p>
+
 # Caietul scoutului
 
 Aplicație web de scouting fotbalistic, într-un singur fișier (`index.html`). Rulează 100% în browser, fără server, fără API și fără biblioteci externe. Datele rămân pe dispozitivul tău.
@@ -35,3 +37,11 @@ Aplicație web de scouting fotbalistic, într-un singur fișier (`index.html`). 
 
 - Aplicația nu aduce date din internet. Informațiile (statistici, valori de piață, observații) le introduci tu.
 - Textele scrise de tine nu se traduc automat în raport. Se traduc doar etichetele, atributele, pozițiile și celelalte câmpuri fixe.
+
+## Pictogramă pe ecranul principal
+
+Fișierele `icon.png` și `manifest.webmanifest` dau aplicației pictograma ei când o adaugi pe ecranul principal.
+- iPhone (Safari): Share → *Add to Home Screen*.
+- Android (Chrome): meniul ⋮ → *Add to Home screen* / *Install app*.
+
+Atenție: pe iPhone, aplicația deschisă de pe ecranul principal poate avea propriul spațiu de date, separat de Safari. Mută datele cu *Exportă copie de siguranță* și *Importă copie*.
